@@ -361,7 +361,7 @@ documentation, preserve the required copyright notices, attribution, and
 license terms. Do not imply that third-party material is original to
 this repository.
 
-## Getting started
+# Getting started
 
 1.  Review the agent core and skill index.
 2.  Choose the templates relevant to your software project.
